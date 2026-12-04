@@ -2,7 +2,7 @@
 Small implementation of the Enigma machine in Java programming language.
 The implementation includes a unique directory with all necessary files to emulate the machine.
 
-##Introduction: the Enigma machine
+## Introduction: the Enigma machine
 It is well known the role this electromechanical machine had during WW2: it was the main German encrypting method during the war, and Enigma was saw by the own Germans as unbreakable due to the powerful cypher system it had. The Enigma machine made use of a little set of components to achieve that. Such components were: three rotors, a plugboard, and a reflector. The rest of the components is not of interest to emulate Enigma since it has nothing to do with ciphering.
 
 ### The plugboard
@@ -30,7 +30,7 @@ Once downloaded the files, execute the following commands in terminal:
 javac *.java
 java Main
 ```
-Now the program has been initiated and it is possible to configure Enigma. To configurate Enigma, the Walzenlage, Ringstellung and Steckerverbindungen must be entered by the console, in that order. For example:
+Now the program has been initiated and it is possible to configure Enigma. To do that, the Walzenlage, Ringstellung and Steckerverbindungen must be entered by the console, in that order. For example:
 ```java
 // Walzenlage:
 IV
